@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Lilita+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lilita+One&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: "Ubuntu", sans-serif;
+   font-weight: 300;
+}
+header{
+    width: 100%;
+}
+
+.container-sign {
+  display: flex;
+  align-items: center;
+  justify-content: center; 
+  position: relative;
+  padding: 0.5rem 1rem;
+  background-color: #111;
+  color: white;
+}
+.containerHeader{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: white;
+    padding: 2rem;
+}
+.containerHeader h2 {
+    font-family: "Lilita One", sans-serif;
+  font-weight: 400;
+  font-size: 2rem;
+}
+.signUp {
+  text-align: center;
+}
+
+.x {
+  position: absolute;
+  right: 1rem;
+  cursor: pointer;
+  font-size: 1.5rem;
+  }
+
+.icons{
+    font-size: 1.3rem;
+ display: flex;
+ gap: 1rem;    
+ align-items: center;
+}
+a{
+    color: white;
+}
+
+ul{
+list-style: none;
+display: flex;
+gap: 2rem;
+}
+
+
+
+.input {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+
+  background-color: #f1f1f1;
+  border-radius: 20rem;   
+  padding: 0.6rem 1rem;
+
+  width: 100%;
+  max-width: 40rem;
+}
+
+.input i {
+  color: #888;
+  font-size: 1.1rem;
+}
+
+.input input {
+  border: none;
+  outline: none;
+  background: transparent;
+
+  width: 100%;
+  font-size: 1rem;
+  color: #333;
+}
+/* .lilita-one-regular {
+  font-family: "Lilita One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.ubuntu-light {
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+} */
